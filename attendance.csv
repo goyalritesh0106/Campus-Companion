@@ -1,0 +1,13 @@
+roll_no,subject,total,attended,percentage
+101,Python,20,16,80.0
+101,Digital Design,20,18,90.0
+101,Mathematics,20,15,75.0
+102,Python,20,14,70.0
+102,Digital Design,20,15,75.0
+102,Mathematics,20,12,60.0
+103,Python,20,12,60.0
+103,Digital Design,20,13,65.0
+103,Mathematics,20,14,70.0
+104,Python,20,18,90.0
+104,Digital Design,20,17,85.0
+104,Mathematics,20,16,80.0
